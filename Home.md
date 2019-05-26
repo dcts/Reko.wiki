@@ -15,8 +15,3 @@
   - has no reko account (yet). 
   - has to put in his/her name to leave rekos (stored as `teller_name`)
 
-GO TO:
-- [DB Schema](https://github.com/dcts/reko/wiki/DB-Schema)
-- [API Call](https://github.com/dcts/reko/wiki/API-Call)
-- [Usefull Resources](https://github.com/dcts/reko/wiki/Usefull-Resources)
-
