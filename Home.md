@@ -16,3 +16,12 @@
 - `Friend` (teller) 
   - has no reko account (yet). 
   - has to put in his/her name to leave rekos (stored as `teller_name`)
+
+### API calls Itunes
+|Model|Itunes API route||
+|---|---|---|
+|Movie|||
+|Documentary|||
+|Serie|||
+|Podcast|||
+|Audiobook|||
