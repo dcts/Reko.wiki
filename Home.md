@@ -1,8 +1,5 @@
 # Welcome to the reko wiki!
 
-### DB Schema
-<img src="https://user-images.githubusercontent.com/44790691/58376331-2163e800-7f69-11e9-8165-dc41d56de75b.png" alt="db-schema-reko" width="600">
-
 ## Naming
 - `asker`: **receives** the reko from the `teller`!
 - `teller`: **gives** the reko to the `asker`! 
