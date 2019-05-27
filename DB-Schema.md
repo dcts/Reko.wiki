@@ -1,6 +1,6 @@
 # DB Schema
 
-<img src="https://user-images.githubusercontent.com/44790691/58435446-e4126e00-80c0-11e9-9aba-6e1783fd2262.png" alt="db-schema-reko" width="800">
+<img src="https://user-images.githubusercontent.com/44790691/58439340-d0243780-80d3-11e9-8c78-b4203dc69776.png" alt="db-schema-reko" width="800">
 
 ### XML-File
 - the db schema can be loaded using the [lewagon schema tool](http://db.lewagon.com)
