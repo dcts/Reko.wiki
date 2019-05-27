@@ -13,9 +13,11 @@
 |prefix|verb|URI|controller|description|
 
 # Admin Routes
-|prefix|verb|URI|controller|description|
-|---|---|---|---|---|
-|admin|GET|/admin|admins #home|Reko Backend Controlpanel|
-|admin _rekos|GET|/admin /rekos|admins #rekos|lists all rekos|
-|admin _recommendables|GET|/admin /recommendables|admins #recommendables|lists all recommendables in our database: Movies / Documentaries, Series, (Audiobooks, Podcasts)|
-|admin _users|GET|/admin /users|admins #users|lists all users|
+|verb|URI|controller|description|
+|---|---|---|---|
+|GET|/admins|admins #home|Reko Backend Controlpanel|
+|GET|/admins /users|admins #users|lists all users|
+|GET|/admin /rekos|admins #rekos|lists all rekos|
+|GET|/admins /recommendables|admins #recommendables|lists all recommendables in our database: Movies / Documentaries, (Series, Audiobooks, Podcasts)|
+|GET|/admins /preferences|admins #preferences|lists all preferences|
+|GET|/admins /beta_applicants|admins #beta_applicants|lists all beta applicants (email list)|
