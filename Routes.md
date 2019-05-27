@@ -1,3 +1,6 @@
+# GOOGLE DOCS
+file [here](https://docs.google.com/spreadsheets/d/1pQbEEHioawCtUy-ZAnp3M2GsWHsMP8llgJubb7AfT5c/edit#gid=0)
+
 # Public Routes
 |prefix|verb|URI|controller|description|
 |---|---|---|---|---|
