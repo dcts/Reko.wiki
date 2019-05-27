@@ -18,6 +18,6 @@
 |prefix|verb|URI|controller|description|
 |---|---|---|---|---|
 |admin|GET|/admin|admins #home|Reko Backend Controlpanel|
-|admin _rekos|GET|/admin/rekos|admins #rekos|lists all rekos|
-|admin _recommendables|GET|/admin/recommendables|admins #recommendables|lists all recommendables in our database: Movies / Documentaries, Series, (Audiobooks, Podcasts)|
-|admin _users|GET|/admin/users|admins #users|lists all users|
+|admin _rekos|GET|/admin /rekos|admins #rekos|lists all rekos|
+|admin _recommendables|GET|/admin /recommendables|admins #recommendables|lists all recommendables in our database: Movies / Documentaries, Series, (Audiobooks, Podcasts)|
+|admin _users|GET|/admin /users|admins #users|lists all users|
