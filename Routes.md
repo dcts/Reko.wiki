@@ -1,24 +1,23 @@
 # Public Routes
-|verb|prefix|URI|controller|
-|---|---|---|---|
-|GET|/|URI|controller|
-|verb|prefix|URI|controller|
-|verb|prefix|URI|controller|
-|verb|prefix|URI|controller|
+|prefix|verb|URI|controller|description|
+|---|---|---|---|---|
+|root|GET|/|pages#home|Sign in (if you are already a user) OR sign up for beta (just leaving your email address)|
+|prefix|verb|URI|controller|description|
+|prefix|verb|URI|controller|description|
+|prefix|verb|URI|controller|description|
+
 
 
 # User Routes
-|verb|prefix|URI|controller|
-|---|---|---|---|
-|verb|prefix|URI|controller|
-|verb|prefix|URI|controller|
-|verb|prefix|URI|controller|
-|verb|prefix|URI|controller|
+|prefix|verb|URI|controller|description|
+|---|---|---|---|---|
+|root|GET|/|pages#home|description|
+|prefix|verb|URI|controller|description|
 
 # Admin Routes
-|verb|prefix|URI|controller|
-|---|---|---|---|
-|verb|prefix|URI|controller|
-|verb|prefix|URI|controller|
-|verb|prefix|URI|controller|
-|verb|prefix|URI|controller|
+|prefix|verb|URI|controller|description|
+|---|---|---|---|---|
+|admin|GET|/admin|admins#home|Reko Backend Controlpanel|
+|admin_rekos|GET|/admin/rekos|admins#rekos|lists all rekos|
+|admin_recommendables|GET|/admin/recommendables|admins#recommendables|lists all recommendables in our database: Movies / Documentaries, Series, (Audiobooks, Podcasts)|
+|admin_users|GET|/admin/users|admins#users|lists all users|
