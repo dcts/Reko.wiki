@@ -2,10 +2,7 @@
 |prefix|verb|URI|controller|description|
 |---|---|---|---|---|
 |root|GET|/|pages #home|Sign in (if you are already a user) OR sign up for beta (just leaving your email address)|
-|prefix|verb|URI|controller|description|
-|prefix|verb|URI|controller|description|
-|prefix|verb|URI|controller|description|
-
+|new _beta _registration|GET|/betas/ sign_up|betas #new|Needs a valid passed as query param, otherwise redirecting to landing page (token stored in .EVN file)|
 
 
 # User Routes
