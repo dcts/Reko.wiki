@@ -1,0 +1,3 @@
+### Swiping elements
+- not that easy...
+- [codepen example](https://jsfiddle.net/rvuayqeo/1/)
