@@ -19,7 +19,8 @@
 |---|---|---|---|
 |GET|/admins|admins #home|Reko Backend Controlpanel|
 |GET|/admins /users|admins #users|lists all users|
-|GET|/admin /rekos|admins #rekos|lists all rekos|
+|GET|/admins /users /:id|admins #user|lists all rekos of a specific user|
+|GET|/admins /rekos|admins #rekos|lists all rekos|
 |GET|/admins /recommendables|admins #recommendables|lists all recommendables in our database: Movies / Documentaries, (Series, Audiobooks, Podcasts)|
 |GET|/admins /preferences|admins #preferences|lists all preferences|
 |GET|/admins /beta_applicants|admins #beta_applicants|lists all beta applicants (email list)|
