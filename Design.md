@@ -9,3 +9,4 @@
 
 # Colors 
 * Reko-purple #6966F6
+* default font: #5E5E5E
