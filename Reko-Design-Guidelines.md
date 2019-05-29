@@ -1,6 +1,6 @@
 
 # Reko Type Faces:
-## Main Type:
+### Master Font
 * font-family: 'Roboto', sans-serif; 
 * font-weight: 400;
 * font-weight: 500;
@@ -8,7 +8,8 @@
 * font-weight: 900;
 * color:  #5E5E5E; (Reko gray)
 
-## Display Type
+### Display Font
+(Please don't use with out checking with @heyholmes)
 * font-family: 'Quicksand', sans-serif;
 * font-weight: 400;
 * font-weight: 700;
@@ -20,8 +21,8 @@
 * Dark Green: #297A6A
 * Gray: #5E5E5E 
 
-# Legos
-## Color Classes 
+
+## Using Design Classes 
 To change the background to any div choose one of these classes:
 * white 
 * gray 
