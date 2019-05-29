@@ -1,5 +1,6 @@
 
-# Reko Type Faces:
+# Type Faces:
+
 ### Master Font
 * font-family: 'Roboto', sans-serif; 
 * font-weight: 400;
@@ -14,7 +15,10 @@
 * font-weight: 400;
 * font-weight: 700;
 
+
+
 # Brand Colors 
+
 * Violet: #6966F6
 * Dark Violet: #5A5766
 * Green: #61E786
@@ -22,7 +26,8 @@
 * Gray: #5E5E5E 
 
 
-### Button & Font classes
+
+# Button & Font classes
 
 Start all buttons with this class:
 * class=" bttn "
@@ -66,6 +71,9 @@ class = "bttn b-small b-dark-violet"
 <img width="99" alt="Screen Shot 2019-05-30 at 12 30 18 AM" src="https://user-images.githubusercontent.com/4623868/58595787-1f07d380-8272-11e9-801f-000c83dbfe9f.png">
 
 ### for round buttons use class:"bttn-round" then modify it with b-COLOR
+
+
+
 
 # Master Containers for all pages:
 
