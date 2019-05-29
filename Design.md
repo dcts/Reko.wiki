@@ -13,3 +13,7 @@
 * Dark Violet: #5A5766
 * Green: #61E786
 * Gray: #5E5E5E 
+
+# Lego Classes
+## Colors Classes 
+* To change the background to any div add class = "gray"
