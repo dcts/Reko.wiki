@@ -24,8 +24,14 @@ To change the background to any div choose one of these classes:
 * green
 
 # Master Containers 
-##<div class="background-container INSER COLOR CLASS">
-  <div class="master-container">  
-#INSERT HTML HERE
-  </div>
+
+##INSERT ENTIRE PAGE IN THESE TWO DIVS
+```
+<div class="background-container INSER COLOR CLASS">
+    <div class="master-container">  
+        <div class="paper-wrapper">
+         ##THEN INSERT ANYTHING ON THE PAPER LIST IN THIS WRAPPER
+        </div>
+    </div>
 </div>
+```
