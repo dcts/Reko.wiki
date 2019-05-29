@@ -1,5 +1,5 @@
 
-# Font Family options:
+# Font Options:
 
 * font-family: 'Roboto', sans-serif; 
 * font-weight: 400
