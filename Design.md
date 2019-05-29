@@ -8,5 +8,6 @@
 
 
 # Colors 
-* Reko-purple #6966F6
-* default font: #5E5E5E
+* Purple-Heart #6966F6
+* Go-Green #61E786
+* Font Color Gray: #5E5E5E
