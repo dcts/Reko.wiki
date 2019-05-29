@@ -5,10 +5,11 @@
 * font-weight: 400
 * font-weight: 500
 * font-weight: 700
+* color:  #5E5E5E (Reko gray)
 
 
 # Colors 
-* Reko Violet: #6966F6
-* Selected Button / Dark Violet: #5A5766
-* Green Button: #61E786
-* Font Color / Gray: #5E5E5E
+* Violet: #6966F6
+* Dark Violet: #5A5766
+* Green: #61E786
+* Gray: #5E5E5E 
