@@ -22,18 +22,43 @@
 * Gray: #5E5E5E 
 
 
-## Using Design Classes 
+### Button & Font classes
+
+Start all buttons with this class:
+* class=" bttn "
+
+Then add a size:
+* b-small
+* b-medium
+* b-large
+* b-wide (you can add this to another size to make the button wider) 
+
+Then choose a background color:
+* b-white 
+* b-gray 
+* b-violet
+* b-dark-violet 
+* b-green
+* b-dark-green
+
+To change the font color add:
+* t-white 
+* t-gray 
+* t-violet
+* t-dark-violet 
+* t-green
+* t-dark-green
+
+### EXAMPLES:
 
 <img width="296" alt="Screen Shot 2019-05-30 at 12 15 25 AM" src="https://user-images.githubusercontent.com/4623868/58595181-0eeef480-8270-11e9-90ad-c21523df306e.png">
 
-To change the background to any div choose one of these classes:
-* white 
-* gray 
-* violet
-* dark-violet 
-* green
+### THIS =
+class = "bttn b-large b-wide b-violet"
 
-# Master Containers 
+
+
+# Master Containers for all pages:
 
 ```
 
