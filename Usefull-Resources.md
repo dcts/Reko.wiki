@@ -5,3 +5,5 @@ Whenever you adapt a solution from stackoverflow or somewhere else, either put i
 - Associations with aliases: [example by Andy](https://gist.github.com/progapandist/33f751019e7eaf1ad89784274177e1f6) (Tinder where each person can receive or get likes. Similar to Reko, where each user can receive or get rekos) 
 - Associations [Polymorphism](https://guides.rubyonrails.org/association_basics.html#polymorphic-associations) (used to map different models to one single foreign key!)
 - [JAVASCRPT fetch cross origin (CORS)](https://javascript.info/fetch-crossorigin) 
+### horizontal scrolling with CSS GRID
+https://uxdesign.cc/creating-horizontal-scrolling-containers-the-right-way-css-grid-c256f64fc585
