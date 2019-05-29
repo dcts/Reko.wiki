@@ -23,6 +23,9 @@
 
 
 ## Using Design Classes 
+
+<img width="296" alt="Screen Shot 2019-05-30 at 12 15 25 AM" src="https://user-images.githubusercontent.com/4623868/58595181-0eeef480-8270-11e9-90ad-c21523df306e.png">
+
 To change the background to any div choose one of these classes:
 * white 
 * gray 
@@ -31,7 +34,6 @@ To change the background to any div choose one of these classes:
 * green
 
 # Master Containers 
-
 
 ```
 
