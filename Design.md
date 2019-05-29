@@ -8,6 +8,7 @@
 
 
 # Colors 
-* Purple-Heart #6966F6
-* Go-Green #61E786
-* Font Color Gray: #5E5E5E
+* Reko Violet: #6966F6
+* Selected Button / Dark Violet: #5A5766
+* Green Button: #61E786
+* Font Color / Gray: #5E5E5E
