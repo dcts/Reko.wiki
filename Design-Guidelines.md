@@ -65,7 +65,7 @@ class = "bttn b-small b-dark-violet"
 
 <img width="99" alt="Screen Shot 2019-05-30 at 12 30 18 AM" src="https://user-images.githubusercontent.com/4623868/58595787-1f07d380-8272-11e9-801f-000c83dbfe9f.png">
 
-###for round buttons use class:"bttn-round"
+### for round buttons use class:"bttn-round" then modify it with b-COLOR
 
 # Master Containers for all pages:
 
