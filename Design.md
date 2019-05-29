@@ -30,8 +30,8 @@ To change the background to any div choose one of these classes:
 ##INSERT ENTIRE PAGE IN THESE TWO DIVS
 <div class="background-container INSERT COLOR CLASS">
     <div class="master-container">  
+        ##THEN INSERT ANYTHING ON THE PAPER LIST IN THIS WRAPPER
         <div class="paper-wrapper">
-         ##THEN INSERT ANYTHING ON THE PAPER LIST IN THIS WRAPPER
         </div>
     </div>
 </div>
