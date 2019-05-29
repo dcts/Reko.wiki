@@ -2,10 +2,11 @@
 # Font Options:
 
 * font-family: 'Roboto', sans-serif; 
-* font-weight: 400
-* font-weight: 500
-* font-weight: 700
-* color:  #5E5E5E (Reko gray)
+* font-weight: 400;
+* font-weight: 500;
+* font-weight: 700;
+* font-weight: 900;
+* color:  #5E5E5E; (Reko gray)
 
 
 # Brand Colors 
