@@ -28,7 +28,7 @@ To change the background to any div choose one of these classes:
 
 ```
 
-<div class="background-container INSERT COLOR CLASS">
+<div class="background-container #CHOOSE COLOR CLASS">
    <div class="master-container"> 
      ##INSERT ENTIRE PAGE IN THESE TWO DIVS 
         
