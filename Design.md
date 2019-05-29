@@ -8,12 +8,13 @@
 * color:  #5E5E5E (Reko gray)
 
 
-# Colors 
+# Brand Colors 
 * Violet: #6966F6
 * Dark Violet: #5A5766
 * Green: #61E786
 * Gray: #5E5E5E 
 
-# Lego Classes
-## Colors Classes 
-* To change the background to any div add class = "gray"
+# Legos
+## Color Classes 
+* To change the background to any div choose one of these classes:
+(white, gray, violet, dark-violet, green)
