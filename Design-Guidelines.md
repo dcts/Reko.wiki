@@ -42,12 +42,12 @@ Then choose a background color:
 * b-dark-green
 
 To change the font color add:
-* t-white 
-* t-gray 
-* t-violet
-* t-dark-violet 
-* t-green
-* t-dark-green
+* f-white 
+* f-gray 
+* f-violet
+* f-dark-violet 
+* f-green
+* f-dark-green
 
 ### EXAMPLES:
 
