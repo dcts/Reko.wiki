@@ -16,5 +16,9 @@
 
 # Legos
 ## Color Classes 
-* To change the background to any div choose one of these classes:
-(white, gray, violet, dark-violet, green)
+To change the background to any div choose one of these classes:
+* white 
+* gray 
+* violet
+* dark-violet 
+* green
