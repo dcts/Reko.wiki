@@ -22,3 +22,10 @@ To change the background to any div choose one of these classes:
 * violet
 * dark-violet 
 * green
+
+# Master Containers 
+<div class="background-container INSER COLOR CLASS">
+  <div class="master-container">  
+#INSERT HTML HERE
+  </div>
+</div>
