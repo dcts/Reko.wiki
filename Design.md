@@ -13,6 +13,7 @@
 * Violet: #6966F6
 * Dark Violet: #5A5766
 * Green: #61E786
+* Dark Green: #297A6A
 * Gray: #5E5E5E 
 
 # Legos
