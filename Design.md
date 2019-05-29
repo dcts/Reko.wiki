@@ -1,6 +1,6 @@
 
-# Font Options:
-
+# Reko Type Faces:
+## Main Type:
 * font-family: 'Roboto', sans-serif; 
 * font-weight: 400;
 * font-weight: 500;
@@ -8,6 +8,10 @@
 * font-weight: 900;
 * color:  #5E5E5E; (Reko gray)
 
+## Display Type
+* font-family: 'Quicksand', sans-serif;
+* font-weight: 400;
+* font-weight: 700;
 
 # Brand Colors 
 * Violet: #6966F6
