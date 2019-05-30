@@ -3,7 +3,7 @@
 - The following workflow allows us to ensure that all javascript files get triggered in the right place and do not cause errors or unpredictable bugs.
 
 ### **HTML** `yourpage.html.erb`
-All our sites have a main container. Give this container an id named following the pattern: `jsTrigger-yourScriptName` (`your-script-name.js` is the file you want to run on this page! Ensure the javascript file is kebab-case and the id is lowerCamelCase)
+All our sites have a main container. Give this container an id named following the pattern: `jsTrigger-yourScriptName` (`your-script-name.js` is the file you want to run on this page! Ensure the javascript file is kebab-case and the `id` of the main container `div` is lowerCamelCase)
 ```html
 <!-- app/views/.../yourpage.html.erb -->
 <div class="background-container" id="jsTrigger-yourScriptName"> 
