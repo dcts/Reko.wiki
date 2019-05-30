@@ -7,7 +7,7 @@ Whenever you adapt a solution from stackoverflow or somewhere else, either put i
 - [JAVASCRPT fetch cross origin (CORS)](https://javascript.info/fetch-crossorigin) 
 
 ### copy link to clipboard (on phone):
-- (STACKOVERFLOW working)[https://stackoverflow.com/questions/32851485/make-clipboard-copy-paste-work-on-iphone-devices/43001673#43001673]
+- [STACKOVERFLOW working](https://stackoverflow.com/questions/32851485/make-clipboard-copy-paste-work-on-iphone-devices/43001673#43001673)
 - https://clipboardjs.com/
 
 ### horizontal scrolling with CSS GRID
