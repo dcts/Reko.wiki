@@ -15,11 +15,8 @@ All our sites have a main container. Give this container an id named following t
 
 ### JS `your-script-name.js`
 ```js
-const yourScriptName = function(elementId) {
-console.log("-----load : your-script-name.js");
-  if (document.getElementById("jsTrigger-copyToClipboard")) {
-    console.log("TRIGGERED : your-script-name.js");
-  }
+const yourScriptName = () => {
+  // your JS code here
 }
 export { yourScriptName }
 ```
@@ -30,8 +27,11 @@ export { yourScriptName }
 // import your script
 import { yourScriptName } from "../components/your-script-name";
 
-// run (trigger) your script
-yourScriptName();
+// conditional trigger of your script
+if (document.getElementById("jsTrigger-yourScriptName")) {
+  yourScriptName();
+  console.log("TRIGGERED : yourScriptName");
+}
 ```
 
 
