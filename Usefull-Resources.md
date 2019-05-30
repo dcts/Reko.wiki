@@ -7,3 +7,7 @@ Whenever you adapt a solution from stackoverflow or somewhere else, either put i
 - [JAVASCRPT fetch cross origin (CORS)](https://javascript.info/fetch-crossorigin) 
 ### horizontal scrolling with CSS GRID
 https://uxdesign.cc/creating-horizontal-scrolling-containers-the-right-way-css-grid-c256f64fc585
+
+## Serving on your phone
+brew cask install ngrok
+ngrok http 3000
