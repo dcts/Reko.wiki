@@ -1,9 +1,9 @@
 # Javascript
 - **Problem**: Webpack packs all javascripts in one file, such that each javascript code is executed on every page! This can lead to unwanted issues and should be tackled in some way such that our website does not break. 
-- **Solution**: one way is the following workflow:
+- The following workflow allows us to ensure that all javascript files get triggered in the right place and do not cause errors or unpredictable bugs.
 
 ### **HTML** `yourpage.html.erb`
-all our sites have a main container. Give this wrapper an id named following the pattern `jsTrigger-yourScriptName` (`your-script-name.js` is the file you want to run on this page!)
+All our sites have a main container. Give this container an id named following the pattern: `jsTrigger-yourScriptName` (`your-script-name.js` is the file you want to run on this page! Ensure the javascript file is kebab-case and the id is lowerCamelCase)
 ```html
 <!-- app/views/.../yourpage.html.erb -->
 <div class="background-container" id="jsTrigger-yourScriptName"> 
