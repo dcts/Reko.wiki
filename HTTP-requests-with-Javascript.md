@@ -1,23 +1,26 @@
 # Custom HTTP requests with javascript
 
-### in view
+### In your VIEW
+encode the autheticity token
 ```html
+<!-- yourpage.html.erb -->
 <input id="auth" type="hidden" value="<%= session[:_csrf_token] %>">
 ```
 
-```
-
+### In your JS
+```js
+// grab the encoded authenticity token
 const authenticityToken = document.getElementById("auth").value;
-```
 
-```
-
-const sendPostRequestToCreateReko = (card) => {
+// send custom Post Request
+const sendPostRequest = () => {
   const xhr = new XMLHttpRequest();
-  // listener for server response
+  
   // whenever the request gets a response the .onload() function gets triggered
+  // its like an event listener
   xhr.onload = function () {    
   };
+
   // DATA TO SEND
   const toSend = {
     authenticity_token: authenticityToken,
