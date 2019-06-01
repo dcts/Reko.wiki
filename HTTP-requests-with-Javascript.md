@@ -28,10 +28,19 @@ const sendPostRequest = () => {
       content: TODO
     }
   };
-  xhr.open("POST", "/rekos");
+  xhr.open("POST", "/feedbacks");
   xhr.setRequestHeader("Content-type", "application/json");
   xhr.send(JSON.stringify(toSend));
   // console.log("POST request send with data: ");
   // console.log(toSend);
 };
+```
+
+### In your controller
+```ruby
+# feedbacks_controller.rb
+def create
+  # now you can acces the send data and process it!
+  params[:feedback][:content] 
+end
 ```
