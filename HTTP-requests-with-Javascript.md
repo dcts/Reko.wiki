@@ -27,7 +27,7 @@ const sendPostRequest = () => {
   // console.log("POST request send with data: ");
   // console.log(toSend);
   // REDIRECT USER AFTER POST REQUEST IF YOU NEED TO
-  // window.location = buildRedirectionUrl();
+  // window.location = <REDIRECTION-URL>
 };
 ```
 
