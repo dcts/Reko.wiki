@@ -1,16 +1,9 @@
 # Custom HTTP requests with javascript
 
-### In your VIEW
-encode the autheticity token
-```html
-<!-- yourpage.html.erb -->
-<input id="auth" type="hidden" value="<%= session[:_csrf_token] %>">
-```
-
 ### In your JS
 ```js
 // grab the encoded authenticity token
-const authenticityToken = document.getElementById("auth").value;
+const authenticityToken = document.querySelector('[name="csrf-token"]').content;
 
 // send custom Post Request
 const sendPostRequest = () => {
@@ -43,4 +36,13 @@ def create
   # now you can acces the send data and process it!
   params[:feedback][:content] 
 end
+```
+
+***
+
+### In your VIEW (DEPRECATED)
+authenticity token gets encoded by rails by default! But if you want to encode it yourselfe thats how you could do it:
+```html
+<!-- yourpage.html.erb -->
+<input id="auth" type="hidden" value="<%= session[:_csrf_token] %>">
 ```
