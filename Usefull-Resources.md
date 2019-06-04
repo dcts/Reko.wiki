@@ -19,3 +19,6 @@ ngrok http 3000
 
 ###
 https://www.youtube.com/watch?v=PffebhZ0khY
+
+### Netflix API alternative
+https://rapidapi.com/unogs/api/unogs?endpoint=56770d2de4b04efee9356e62
