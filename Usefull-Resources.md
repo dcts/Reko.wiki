@@ -22,3 +22,6 @@ https://www.youtube.com/watch?v=PffebhZ0khY
 
 ### Netflix API alternative
 https://rapidapi.com/unogs/api/unogs?endpoint=56770d2de4b04efee9356e62
+
+### Podcast API
+https://www.listennotes.com/api/
