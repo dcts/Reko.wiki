@@ -24,6 +24,8 @@
 * Green: #61E786
 * Dark Green: #297A6A
 * Gray: #5E5E5E 
+* Red: #F35404
+
 
 
 
