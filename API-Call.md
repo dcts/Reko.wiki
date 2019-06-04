@@ -18,3 +18,17 @@ fetch("https://cors-anywhere.herokuapp.com/https://itunes.apple.com/search?media
   })
 });
 ```
+
+### FETCHING DATA FROM IMDB
+```js
+// go to this page:
+https://www.imdb.com/chart/top
+
+// scrape data in the console there
+titles = document.querySelectorAll(".titleColumn");
+movieTitles = [];
+titles.forEach((title) => {
+  movieTitles.push(title.innerText.split(". ")[1]);
+});
+console.log(movieTitles.join("\n"));
+```
