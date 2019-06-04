@@ -8,6 +8,7 @@
 * font-weight: 700;
 * font-weight: 900;
 * color:  #5E5E5E; (Reko gray)
+* color: #8d8c8c; (BACK button)
 
 ### Display Font
 (Please don't use with out checking with @heyholmes)
