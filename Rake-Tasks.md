@@ -1,9 +1,8 @@
 ### Custom Rake Tasks
-```
-# deletes all rekos of the user_id provided
-noglob rails user:reset[1]
-# deletes all movies from database (caution! do not run in prodution. Will break the rekos!)
-noglob rails movies:delete_all
+```bash
+noglob rails user:reset[1] # delete all rekos of a given user 
+noglob rails user:fill_empty_avatars # all users with no image_url get a random avatar
+noblog rails user:reassign_random_avatars # reassigns all avatars of all users
 ```
 
 ### rake recap lecture
