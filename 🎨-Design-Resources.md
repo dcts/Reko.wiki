@@ -101,7 +101,5 @@ class = "bttn b-small b-dark-violet"
 ```
 
 
+https://www.dropbox.com/s/0an6ex2rn6xr4pb/reko-demoday2png.png?dl=0
 
-
-
-https://www.dropbox.com/s/m1vo9a24b3b3172/reko-demoday.png?dl=0
