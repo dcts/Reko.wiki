@@ -1,9 +1,10 @@
 # Javascript
 - **Problem**: Webpack packs all javascripts in one file, such that each javascript code is executed on every page! This can lead to unwanted issues and should be tackled in some way such that our website does not break. 
 - The following workflow allows us to ensure that all javascript files get triggered in the right place and do not cause errors or unpredictable bugs.
+- disclaimer: this does not mean that only the needed javascript is loaded when need, still all javascript is loaded on every page, but its only triggered on the correct page! (no advantage when it comes to pageload speed!)
 
 ### **HTML** `yourpage.html.erb`
-All our sites have a main container. Add a class to this container named with the following the pattern: `jsTrigger-yourScriptName` (`your-script-name.js` is the file you want to run on this page)! 
+Add a hidden input field with a class named with the following the pattern: `jsTrigger-yourScriptName` (`your-script-name.js` is the file you want to run / trigger on this page)! 
 Ensure Naming conventions:
 - javascript file is kebab-case 
 - `class` of the main container `div` is lowerCamelCase
@@ -11,7 +12,7 @@ Ensure Naming conventions:
 
 ```html
 <!-- app/views/.../yourpage.html.erb -->
-<meta class="jsTrigger-yourScriptName">
+<input class="jsTrigger-yourScriptName" type="hidden">
 ```
 
 ### JS `your-script-name.js`
