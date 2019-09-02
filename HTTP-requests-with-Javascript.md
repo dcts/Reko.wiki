@@ -11,7 +11,8 @@ const sendPostRequest = () => {
   
   // whenever the request gets a response the .onload() function gets triggered
   // its like an event listener
-  xhr.onload = function () {    
+  xhr.onload = function () { 
+    console.log(this.responseText);
   };
 
   // DATA TO SEND
@@ -37,6 +38,7 @@ const sendPostRequest = () => {
 def create
   # now you can acces the send data and process it!
   params[:feedback][:content] 
+  render json: { msg: "this will be recieved from by the onload() callback function inside JS" }
 end
 ```
 
